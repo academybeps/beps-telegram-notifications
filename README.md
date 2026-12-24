@@ -48,6 +48,7 @@
 - `test_relay.py` — тесты формата, повторов и очистки отправленного текста.
 - `docs/getcourse-native.md` — встроенные уведомления Helpdesk в GetCourse.
 - `docs/deploy-webhook.md` — требования к собственному постоянно работающему приёмнику.
+- `docs/prodamus-xl.md` — где найти сценарий Prodamus.XL и что показал его текущий экран.
 - `docs/github-editing.md` — редактирование проекта в GitHub.
 
 ## Документация платформ
